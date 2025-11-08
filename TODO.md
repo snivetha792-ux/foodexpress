@@ -1,0 +1,3 @@
+- [x] Change image URLs in menuItems from https to http to allow loading in local file://
+- [x] Add console.log in addToCart function for debugging
+- [x] Test the fixes by opening index.html in browser
